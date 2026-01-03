@@ -4,7 +4,7 @@
 - [Einführung](Einführung)
 
 ## Programmierung
-- [UML Diagramm](UML Diagramm)
+- [UML Diagramm](UMLDiagramm)
 
 ## Sonstiges
 - [FAQ](FAQ)
