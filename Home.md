@@ -2,11 +2,9 @@
 
 ## Grundlagen
 - [Einführung](Einführung)
-- [Installation](Installation)
 
 ## Programmierung
-- [Java Basics](Java-Basics)
-- [Fehlerbehandlung](Fehlerbehandlung)
+- [UML Diagramm](UML Diagramm)
 
 ## Sonstiges
 - [FAQ](FAQ)
