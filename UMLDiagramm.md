@@ -1,1 +1,1 @@
-<img width="1638" height="992" alt="PC-Konfigurator UML-Diagramm" src="https://github.com/user-attachments/assets/19f0685e-ea89-405a-ba9e-fd9659a596a5" />
+<img width="819" height="496" alt="PC-Konfigurator UML-Diagramm" src="https://github.com/user-attachments/assets/19f0685e-ea89-405a-ba9e-fd9659a596a5" />
